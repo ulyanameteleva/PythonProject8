@@ -1,0 +1,4 @@
+Apple is red
+Banana is yellow
+and green,
+And only when it is ripe.
